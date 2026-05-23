@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Job</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="container my-5">
+   <header class="p-3 text-center">
+    <h1 class="logo-animation">Anti-Unemployment</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('find_job_page') }}">Find a Job</a>
+      <a href="{{ url_for('add_job_page') }}">Add a Job</a>
+      <a href="{{ url_for('login_page') }}">Login</a>
+      <a href="{{ url_for('signup_page') }}">Signup</a>
+      <a href="{{ url_for('about_page') }}">About Us</a>
+    </nav>
+  </header>
+
+  <h2>Add a Job</h2>
+  <form action="/add_job" method="POST">
+    <input type="text" name="title" class="form-control mb-2" placeholder="Job Title" required>
+    <input type="text" name="company" class="form-control mb-2" placeholder="Company" required>
+    <input type="text" name="location" class="form-control mb-2" placeholder="Location" required>
+    <input type="text" name="salary" class="form-control mb-2" placeholder="Salary" required>
+    <textarea name="description" class="form-control mb-2" placeholder="Description" required></textarea>
+    <button type="submit" class="btn btn-danger">Add Job</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Employee Portal</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom Theme -->
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="p-3 text-center">
+    <h1 class="logo-animation">Anti-Unemployment</h1>
+    <nav>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('find_job_page') }}">Find a Job</a>
+      <a href="{{ url_for('add_job_page') }}">Add a Job</a>
+      <a href="{{ url_for('login_page') }}">Login</a>
+      <a href="{{ url_for('signup_page') }}">Signup</a>
+      <a href="{{ url_for('about_page') }}">About Us</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="container my-5">
+    <h2 class="text-danger text-center">About Us</h2>
+    <p class="mt-4">
+      Welcome to <strong>Anti-Unemployment</strong>, a platform built to connect talented individuals with
+      meaningful opportunities. Our mission is to reduce unemployment by bridging the gap between job seekers
+      and companies looking for skilled professionals.
+    </p>
+    <p>
+      We believe in empowering people with access to opportunities, motivation, and resources. Whether you’re
+      searching for your first job, planning a career change, or looking to hire top talent, our portal is
+      designed to make the process simple, transparent, and effective.
+    </p>
+    <p>
+      Together, we can create a future where everyone has the chance to thrive in their career.
+    </p>
+  </section>
+
+  <!-- Motivational Quotes -->
+  <section class="quotes text-center my-5">
+    <div class="quote-container">
+      <div class="quote">“The future depends on what you do today.” – Mahatma Gandhi</div>
+      <div class="quote">“Act as if what you do makes a difference. It does.” – William James</div>
+      <div class="quote">“Don’t watch the clock; do what it does. Keep going.” – Sam Levenson</div>
+    </div>
+  </section>
+</body>
+</html>
