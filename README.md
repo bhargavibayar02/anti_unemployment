@@ -1,11 +1,11 @@
-# Anti-unemployment 🏢
+# Anti-unemployment 
 
 A **Flask-based Job Portal** that allows users to sign up, log in, post jobs, browse available opportunities, and apply for positions.  
 The system integrates **MongoDB** for persistence, **Flask-Bcrypt** for secure password hashing, and provides both **web pages** and **API endpoints**.
 
 ---
 
-## 🔧 System Overview
+##  System Overview
 
 - **Authentication**
   - Users can sign up with email and password.
